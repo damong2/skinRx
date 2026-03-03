@@ -1,0 +1,196 @@
+/* layout */
+#gnb {
+  width: 100%;
+  height: 32px;
+  background-color: #000;
+  /* margin-bottom: 20px; */
+}
+#header {
+}
+#nav {
+}
+#main {
+}
+#footer {
+}
+
+/* container */
+.container {
+  width: 944px;
+  margin: 0 auto;
+  /* background-color: rgba(153, 205, 50, 0.295); */
+}
+
+/* gnb */
+.gnb_inner {
+  height: inherit; /*부모의 height값을 상속받는다*/
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#gnb h6 {
+  font-size: 0.8em; /*1em이 reset에서 body값과 동일 2em은 *2 */
+}
+#gnb h6 a {
+  color: #fff;
+}
+#gnb h6 a:hover {
+  color: rgb(255, 255, 83);
+}
+
+#gnb ul {
+  display: flex;
+}
+#gnb ul li {
+}
+#gnb ul li a {
+  color: #fff;
+  font-size: 0.85em;
+  padding: 0 9px;
+}
+#gnb ul li a:hover {
+  color: rgb(255, 83, 83);
+}
+
+/* 이미지를 표현하는 방법
+  1) HTML태그를 통해 표현하는 방법 ex) <img src="" alt="">
+    - 중요한 이미지를 표현할 때 (배너 등등)
+  2) CSS 속성값을 통해 표현하는 방법 ex) {background: ....}
+  3) 이미지 스프라이트 방법 : 아이콘 종류에 많이 쓰인다
+*/
+
+/* 아이콘 */
+#gnb h6 span {
+  display: inline-block;
+  width: 15px;
+  height: 10px;
+  background-color: yellow;
+  background: url(../img/icons.png) -350px 2px;
+  margin-left: 2px;
+}
+#gnb ul li span {
+  width: 15px;
+  height: 10px;
+  /* width: 30px;
+  height: 16px; */
+  display: inline-block;
+  background: url(../img/icons.png) 0 0;
+}
+#gnb ul li:nth-child(3) span {
+  background-position: -300px 2px;
+}
+#gnb ul li:nth-child(4) span {
+  background-position: -200px 2px;
+}
+#gnb ul li:nth-child(6) span {
+  background-position: -250px 2px;
+}
+
+/* header */
+/* .header_inner {
+  display: flex;
+  justify-content: space-between;
+}
+.header_inner .menu {
+  display: flex;
+}
+.header_inner .menu li {
+  padding: 10px;
+}
+.header_inner .menu li a {
+}
+.header_inner .menu li a:hover {
+}
+
+.header_inner .logo {
+}
+.logo a {
+}
+.header_inner .logo a span {
+  color: #c0c0c0;
+}
+.header_inner .logo a:hover {
+}
+.button {
+}
+.header_inner input {
+  width: 190px;
+  height: 25px;
+  border: 1px solid #aaaaaa;
+}
+.button button {
+  width: 15px;
+  height: 10px;
+  background: url(../img/lip.png) 0 0;
+}
+#Search {
+  background: url(../img/lip.png) no-repeat right;
+  background-size: 20px 15px;
+} */
+
+/* header - 선생님 풀이 */
+.header_inner {
+  height: 109px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+ul.menu {
+  display: flex;
+}
+ul.menu li {
+}
+ul.menu li a {
+  display: block;
+  position: 0 11px;
+  font-size: 13px;
+  font-weight: bold;
+  position: relative;
+}
+ul.menu li:first-child a {
+  padding-left: 0;
+}
+/* 가상요소, :: CSS에서 문자를 넣을 수 있다 */
+ul.menu li a.bar::after {
+  content: "";
+  width: 1px;
+  height: 11px;
+  background: #000;
+  position: absolute;
+  top: 2px;
+  right: 0;
+}
+ul.menu li a:hover {
+  color: #cf1313;
+}
+h1.logo {
+  font-size: 3.5em;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+h1.logo a {
+  color: #000;
+  font-weight: 400;
+  letter-spacing: 5px;
+}
+h1.logo a span {
+  color: #727272;
+}
+
+.search_box {
+  display: flex;
+  border: 1px solid #000;
+}
+.search_box input {
+  width: 164px;
+  height: 36px;
+  padding-left: 10px;
+}
+.search_box button {
+  width: 36px;
+  height: 36px;
+  background: url(../img/lip.png) no-repeat center;
+  background-size: 80%;
+}
